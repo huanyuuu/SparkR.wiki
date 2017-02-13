@@ -102,14 +102,21 @@ spark.yarn.jars hdfs://hadoop-ha/user/spark/share/jars/*
 ```{r}
 sparkR.session(master = "spark://master-ip:7077", sparkConfig = list(spark.driver.memory = "4g", spark.executor.memory = "6g",spark.executor.instances = "6"))
 ```
-參考 http://spark.apache.org/docs/latest/running-on-yarn.html
+參考 
+
+http://spark.apache.org/docs/latest/running-on-yarn.html
+
+http://spark.apache.org/docs/latest/sparkr.html#upgrading-to-sparkr-210
 
 #記憶體配置
 參考 https://www.cloudera.com/documentation/enterprise/5-2-x/topics/cdh_ig_yarn_tuning.html
 
-用cloudera提供的試算表配置記憶體
+用Cloudera提供的試算表配置記憶體
 
 設定yarn-site.xml mapred-site.xml
+
+#SparkR指令
+http://spark.apache.org/docs/latest/api/R/index.html
 
 #其他
 ##不使用RStudio啟動
