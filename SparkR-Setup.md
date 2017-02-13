@@ -106,7 +106,9 @@ sparkR.session(master = "spark://master-ip:7077", sparkConfig = list(spark.drive
 
 #記憶體配置
 參考 https://www.cloudera.com/documentation/enterprise/5-2-x/topics/cdh_ig_yarn_tuning.html
+
 用cloudera提供的試算表配置記憶體
+
 設定yarn-site.xml mapred-site.xml
 
 #其他
