@@ -69,8 +69,14 @@ hdfs.init()
 #create SparkR session
 Sys.setenv(SPARK_HOME = "/usr/local/spark")
 library(SparkR, lib.loc = c(file.path(Sys.getenv("SPARK_HOME"), "R", "lib")))
-sparkR.session(master = "yarn-client", sparkConfig = list(spark.driver.memory = "4g", spark.executor.memory = "4g"))
+sparkR.session(master = "yarn-client", sparkConfig = list(spark.driver.memory = "4g", spark.executor.memory = "6g",,spark.executor.instances = "6"))
 ```  
+
+參考 
+
+http://spark.apache.org/docs/latest/running-on-yarn.html
+
+http://spark.apache.org/docs/latest/sparkr.html#upgrading-to-sparkr-210
 
 #**SparkR on Spark Cluster**
 
@@ -100,13 +106,9 @@ spark.yarn.jars hdfs://hadoop-ha/user/spark/share/jars/*
 
 ####使用RStudio執行指令
 ```{r}
-sparkR.session(master = "spark://master-ip:7077", sparkConfig = list(spark.driver.memory = "4g", spark.executor.memory = "6g",spark.executor.instances = "6"))
+sparkR.session(master = "spark://master-ip:7077", sparkConfig = list(spark.driver.memory = "4g", spark.executor.memory = "6g"))
 ```
-參考 
 
-http://spark.apache.org/docs/latest/running-on-yarn.html
-
-http://spark.apache.org/docs/latest/sparkr.html#upgrading-to-sparkr-210
 
 #**記憶體配置**
 參考 https://www.cloudera.com/documentation/enterprise/5-2-x/topics/cdh_ig_yarn_tuning.html
