@@ -1,11 +1,11 @@
 
-#目的
+#**目的**
 
 1.實作SparkR on YARN mode
 
 2.實作SparkR on Spark Cluster mod
 
-#版本
+#**版本**
 
 Hadoop-2.7.3
 
@@ -18,7 +18,7 @@ R-3.3.2
 RStudio-1.0.44
 
 
-#安裝 
+#**安裝** 
 ###(安裝路徑：/usr/local/)
 
  1.Hadoop基本安裝（see hadoopcluster)
@@ -28,7 +28,7 @@ RStudio-1.0.44
  3.選定至少一台電腦安裝RStudio
 
 
-#SparkR on YARN
+#**SparkR on YARN**
 
 ##讓Spark跑在YARN上：
 
@@ -72,7 +72,7 @@ library(SparkR, lib.loc = c(file.path(Sys.getenv("SPARK_HOME"), "R", "lib")))
 sparkR.session(master = "yarn-client", sparkConfig = list(spark.driver.memory = "4g", spark.executor.memory = "4g"))
 ```  
 
-#SparkR on Spark Cluster
+#**SparkR on Spark Cluster**
 
 ####Configure slaves
 
@@ -108,17 +108,17 @@ http://spark.apache.org/docs/latest/running-on-yarn.html
 
 http://spark.apache.org/docs/latest/sparkr.html#upgrading-to-sparkr-210
 
-#記憶體配置
+#**記憶體配置**
 參考 https://www.cloudera.com/documentation/enterprise/5-2-x/topics/cdh_ig_yarn_tuning.html
 
 用Cloudera提供的試算表配置記憶體
 
 設定yarn-site.xml mapred-site.xml
 
-#SparkR指令
+#**SparkR指令**
 http://spark.apache.org/docs/latest/api/R/index.html
 
-#其他
+#**其他**
 ##不使用RStudio啟動
 cd /usr/local/spark/bin
 ###SparkR on YARN
