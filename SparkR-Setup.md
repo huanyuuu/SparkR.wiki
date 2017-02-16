@@ -86,7 +86,8 @@ http://spark.apache.org/docs/latest/sparkr.html#upgrading-to-sparkr-210
    cp slaves.template slaves
 
    vim spark-env.sh
-   for example:
+
+  **for example:**
 ```{bash}
 slave1
 slave2
