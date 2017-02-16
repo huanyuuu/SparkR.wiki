@@ -3,7 +3,7 @@
 
 1.實作SparkR on YARN mode
 
-2.實作SparkR on Spark Cluster mod
+2.實作SparkR on Spark Cluster mode
 
 #**版本**
 
