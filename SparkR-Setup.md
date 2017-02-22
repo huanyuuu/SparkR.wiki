@@ -3,7 +3,7 @@
 
 1.實作SparkR on YARN mode
 
-2.實作SparkR on Spark Cluster mode
+2.實作SparkR on Spark Standalone mode
 
 #**版本**
 
@@ -78,7 +78,7 @@ http://spark.apache.org/docs/latest/running-on-yarn.html
 
 http://spark.apache.org/docs/latest/sparkr.html#upgrading-to-sparkr-210
 
-#**SparkR on Spark Cluster**
+#**SparkR on Spark Standalone**
 
 ####Configure slaves
 
@@ -101,7 +101,7 @@ vim spark-defaults.conf
 ```{bash}
 spark.yarn.jars hdfs://hadoop-ha/user/spark/share/jars/*
 ```
-#####Start Spark Cluster
+#####Start Spark standalone
    cd /usr/local/spark/sbin
    ./start-all.sh
 
